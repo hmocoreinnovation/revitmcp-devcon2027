@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NoWarn>$(NoWarn);MSB3277</NoWarn>
+
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Nice3point.Revit.Api.RevitAPI" Version="2026.*" />
+    <PackageReference Include="Nice3point.Revit.Api.RevitAPIUI" Version="2026.*" />
+
+    <ProjectReference Include="..\RevitMcpContracts\RevitMcpContracts.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\logo_h_light.png" />
+    <EmbeddedResource Include="Resources\logo_h_dark.png" />
+    <EmbeddedResource Include="Resources\logo_core_light.png" />
+    <EmbeddedResource Include="Resources\logo_core_dark.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\samples\demo_template_baseline.json" Condition="Exists('..\..\samples\demo_template_baseline.json')" Link="demo_template_baseline.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

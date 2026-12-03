@@ -1,0 +1,44 @@
+# =====================================================================
+# Security & Proprietary BIM Asset Exclusions (NEVER commit templates/models)
+# =====================================================================
+*.rte
+*.rvt
+*.rfa
+*.rft
+*.adsk
+*template_baselines*
+!*demo_template_baseline.json
+
+# Backup & Revit journal files
+*.00*.rvt
+*.00*.rfa
+*.00*.rte
+journal.*.txt
+*.slog
+
+# .NET Build & Publish Outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ist/
+[Oo]ut/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.log
+
+# Local generated addin manifests with machine-specific paths
+*.local.addin

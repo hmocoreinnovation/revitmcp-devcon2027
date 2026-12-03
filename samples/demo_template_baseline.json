@@ -1,0 +1,121 @@
+{
+  "TemplateName": "CoreInnovation_Demo_Baseline_2026",
+  "TemplatePath": "samples/demo_template_baseline.json",
+  "TemplateLastWriteUtc": "2026-01-01T00:00:00Z",
+  "LineStyles": [
+    "Axis Line",
+    "Centerline",
+    "Demolished",
+    "Hidden",
+    "Hidden Lines",
+    "Lines",
+    "Medium Lines",
+    "Overhead",
+    "Thin Lines",
+    "Wide Lines",
+    "HMO_Demo_PanelJoint",
+    "HMO_Demo_Centerline"
+  ],
+  "FilledRegionTypes": [
+    "Diagonal Crosshatch",
+    "Diagonal Down",
+    "Diagonal Up",
+    "Horizontal",
+    "Solid Black",
+    "Solid Grey",
+    "Vertical",
+    "HMO_Demo_Concrete_Precast",
+    "HMO_Demo_Concrete_TiltUp"
+  ],
+  "TextNoteTypes": [
+    "2.0mm Arial",
+    "2.5mm Arial",
+    "3.5mm Arial",
+    "5.0mm Arial",
+    "7.0mm Arial",
+    "3/32\" Arial",
+    "1/8\" Arial",
+    "1/4\" Arial",
+    "HMO_Demo_Note_2.5mm",
+    "HMO_Demo_Title_5.0mm"
+  ],
+  "DimensionTypes": [
+    "Linear - 2.5mm Arial",
+    "Linear Dimension Style:Linear - 2.5mm Arial",
+    "Linear - 3/32\" Arial",
+    "Angular - 2.5mm Arial",
+    "Angular Dimension Style:Angular - 2.5mm Arial",
+    "Radial - 2.5mm Arial",
+    "Spot Elevation - Target",
+    "HMO_Demo_Dim_2.5mm"
+  ],
+  "TagTypes": [
+    "Standard",
+    "Boxed",
+    "Room Tag",
+    "Room Tag With Area",
+    "Door Tag",
+    "Window Tag",
+    "Wall Tag",
+    "Structural Framing Tag",
+    "Structural Column Tag",
+    "HMO_Demo_TiltUp_Panel_Tag",
+    "HMO_Demo_Precast_Beam_Tag"
+  ],
+  "LevelTypes": [
+    "8mm Head",
+    "Circle Head",
+    "1/4\" Head",
+    "No Head",
+    "HMO_Demo_Level_Metric"
+  ],
+  "GridTypes": [
+    "6.5mm Bubble",
+    "1/4\" Bubble",
+    "6.5mm Bubble - Custom Gap",
+    "HMO_Demo_Grid_6.5mm"
+  ],
+  "ProjectParameters": [
+    "HMO_Demo_AssemblyCode",
+    "HMO_Demo_ConstructionZone",
+    "HMO_Demo_ErectionSequence",
+    "HMO_Demo_ElementWeight_kg",
+    "HMO_Demo_QC_Status"
+  ],
+  "ViewTypesAndTemplates": [
+    "Floor Plan",
+    "FloorPlan:Floor Plan",
+    "Structural Plan",
+    "StructuralPlan:Structural Plan",
+    "Ceiling Plan",
+    "CeilingPlan:Ceiling Plan",
+    "3D View",
+    "ThreeDimensional:3D View",
+    "Building Elevation",
+    "Elevation:Building Elevation",
+    "Building Section",
+    "Section:Building Section",
+    "Wall Section",
+    "Section:Wall Section",
+    "Drafting View",
+    "DraftingView:Drafting View",
+    "HMO_Demo_Structural_Framing_Plan",
+    "HMO_Demo_Panel_ShopDrawing"
+  ],
+  "FamilyTypes": [
+    "A0 metric",
+    "A1 metric",
+    "E1 30 x 42 Horizontal",
+    "HMO_Demo_TiltUp_WallPanel_200mm",
+    "HMO_Demo_Precast_Girder_900mm",
+    "HMO_Demo_Precast_HollowCore_250mm",
+    "HMO_Demo_Isolated_Footing_2400x2400"
+  ],
+  "Families": [
+    "M_Titleblocks",
+    "HMO_Demo_TiltUp_Panel",
+    "HMO_Demo_Precast_Girder",
+    "HMO_Demo_Precast_HollowCore",
+    "HMO_Demo_Isolated_Footing"
+  ]
+}

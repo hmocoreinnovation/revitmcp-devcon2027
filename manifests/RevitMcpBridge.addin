@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>RevitMcpBridge (Model Health Check Demo)</Name>
+
+    <!-- Replace {{BRIDGE_DLL_PATH}} with the full path to your built RevitMcpBridge.dll (or run .\Build-Demo.ps1 -InstallAddin) -->
+    <Assembly>{{BRIDGE_DLL_PATH}}</Assembly>
+
+    <AddInId>8e4c9c3d-1a57-4f21-9b63-d2027c0de101</AddInId>
+    <FullClassName>RevitMcpBridge.App</FullClassName>
+
+    <VendorId>HMO</VendorId>
+    <VendorDescription>Grupo Hermosillo - Core Innovation (Revit MCP Demo)</VendorDescription>
+  </AddIn>
+</RevitAddIns>
